@@ -13,6 +13,8 @@ public class Quiz {
         JOptionPane.showMessageDialog(null, "Se desarrollará el Quiz2_3");
         
         //pruebas para push
+        
+        //prueba push 2
     }
 
 }
